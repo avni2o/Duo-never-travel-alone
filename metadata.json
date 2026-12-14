@@ -1,0 +1,6 @@
+{
+  "name": "DUO — Travel Partner & Ride Sharing",
+  "description": "Don't Travel Alone. Share the Journey. A responsive travel partner and ride-sharing platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
